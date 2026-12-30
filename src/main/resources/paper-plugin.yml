@@ -1,0 +1,6 @@
+name: JQuests
+version: '${version}'
+main: ru.javaroot.jquests.JQuests
+api-version: '26.2'
+folia-supported: true
+authors: [JavaRoot]
