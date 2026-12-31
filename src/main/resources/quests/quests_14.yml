@@ -1,0 +1,1115 @@
+stage: 14
+title: "Гранд-Мастер SMP"
+description:
+  - "&7Заданий в этапе: 50."
+  - "&7Полное прохождение даёт бонусный трофей."
+icon: "NETHERITE_INGOT"
+unlock-required: 32
+bonus-rewards:
+  - item: "NETHERITE_INGOT"
+    amount: 1
+  - item: "SHULKER_BOX"
+    amount: 2
+  - item: "DIAMOND"
+    amount: 10
+  - item: "EXPERIENCE_BOTTLE"
+    amount: 192
+bonus-actions: []
+
+quests:
+  "14-01":
+    order: 1
+    title: "Съешь - золотая морковь"
+    description:
+      - "&7Цель: золотая морковь"
+    icon: "GOLDEN_CARROT"
+    type: EAT
+    target: 100
+    filter:
+      items: ["GOLDEN_CARROT"]
+      label: "золотая морковь"
+    rewards:
+      - item: "COOKED_PORKCHOP"
+        amount: 157
+      - item: "GOLDEN_APPLE"
+        amount: 4
+      - item: "HAY_BLOCK"
+        amount: 46
+      - item: "LEAD"
+        amount: 24
+    actions: []
+  "14-02":
+    order: 2
+    title: "Выпей - длительное ночное зрение"
+    description:
+      - "&7Цель: длительное ночное зрение"
+    icon: "POTION"
+    type: DRINK
+    target: 40
+    filter:
+      potion-types: ["LONG_NIGHT_VISION"]
+      require-long: true
+      require-drinkable: true
+      label: "длительное ночное зрение"
+    rewards:
+      - item: "GLISTERING_MELON_SLICE"
+        amount: 180
+      - item: "SUGAR"
+        amount: 135
+      - item: "FERMENTED_SPIDER_EYE"
+        amount: 90
+      - item: "GOLD_INGOT"
+        amount: 45
+      - item: "DIAMOND"
+        amount: 6
+    actions: []
+  "14-03":
+    order: 3
+    title: "Скрафти - ступени из пурпура"
+    description:
+      - "&7Цель: ступени из пурпура"
+    icon: "PURPUR_STAIRS"
+    type: CRAFT
+    target: 640
+    filter:
+      items: ["PURPUR_STAIRS"]
+      label: "ступени из пурпура"
+    rewards:
+      - item: "HOPPER"
+        amount: 24
+      - item: "POWERED_RAIL"
+        amount: 151
+      - item: "TERRACOTTA"
+        amount: 50
+      - item: "DARK_OAK_PLANKS"
+        amount: 27
+    actions: []
+  "14-04":
+    order: 4
+    title: "Забери из обычной печи - гладкий камень"
+    description:
+      - "&7Цель: гладкий камень"
+    icon: "SMOOTH_STONE"
+    type: SMELT
+    target: 320
+    filter:
+      items: ["SMOOTH_STONE"]
+      label: "гладкий камень"
+    rewards:
+      - item: "DARK_OAK_PLANKS"
+        amount: 118
+      - item: "DEEPSLATE_BRICKS"
+        amount: 75
+      - item: "OBSERVER"
+        amount: 32
+      - item: "PISTON"
+        amount: 27
+    actions: []
+  "14-05":
+    order: 5
+    title: "Приготовь в коптильне - стейк"
+    description:
+      - "&7Цель: стейк"
+    icon: "COOKED_BEEF"
+    type: SMOKE
+    target: 160
+    filter:
+      items: ["COOKED_BEEF"]
+      label: "стейк"
+    rewards:
+      - item: "PUMPKIN_PIE"
+        amount: 92
+      - item: "GOLDEN_CARROT"
+        amount: 69
+      - item: "PUMPKIN_SEEDS"
+        amount: 46
+      - item: "SWEET_BERRIES"
+        amount: 24
+    actions: []
+  "14-06":
+    order: 6
+    title: "Приготовь на костре - стейк"
+    description:
+      - "&7Цель: стейк"
+    icon: "COOKED_BEEF"
+    type: CAMPFIRE_COOK
+    target: 80
+    filter:
+      items: ["COOKED_BEEF"]
+      label: "стейк"
+    rewards:
+      - item: "COOKED_PORKCHOP"
+        amount: 290
+      - item: "GOLDEN_APPLE"
+        amount: 4
+      - item: "POTATO"
+        amount: 84
+      - item: "APPLE"
+        amount: 42
+    actions: []
+  "14-07":
+    order: 7
+    title: "Свари - ночное зрение длительное"
+    description:
+      - "&7Цель: ночное зрение длительное"
+    icon: "BREWING_STAND"
+    type: BREW
+    target: 60
+    filter:
+      potion-types: ["LONG_NIGHT_VISION"]
+      require-long: true
+      label: "ночное зрение длительное"
+    rewards:
+      - item: "FERMENTED_SPIDER_EYE"
+        amount: 178
+      - item: "GLASS_BOTTLE"
+        amount: 96
+      - item: "REDSTONE"
+        amount: 78
+      - item: "FLINT"
+        amount: 41
+      - item: "DIAMOND"
+        amount: 9
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 57
+    actions: []
+  "14-08":
+    order: 8
+    title: "Зачаруй на столе - алмазный инструмент или книга"
+    description:
+      - "&7Цель: алмазный инструмент или книга"
+    icon: "ENCHANTING_TABLE"
+    type: ENCHANT
+    target: 20
+    filter:
+      items: ["DIAMOND_PICKAXE", "DIAMOND_AXE", "DIAMOND_SHOVEL", "DIAMOND_HOE", "DIAMOND_SWORD", "BOOK", "ENCHANTED_BOOK"]
+      label: "алмазный инструмент или книга"
+    rewards:
+      - item: "FLINT"
+        amount: 220
+      - item: "BOOK"
+        amount: 165
+      - item: "BOOKSHELF"
+        amount: 110
+      - item: "GLOWSTONE"
+        amount: 57
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 78
+    actions: []
+  "14-09":
+    order: 9
+    title: "Переименуй на наковальне - любое снаряжение"
+    description:
+      - "&7Цель: любое снаряжение"
+    icon: "ANVIL"
+    type: RENAME
+    target: 20
+    filter:
+      any: true
+      label: "любое снаряжение"
+    rewards:
+      - item: "AMETHYST_SHARD"
+        amount: 184
+      - item: "COAL"
+        amount: 138
+      - item: "LANTERN"
+        amount: 92
+      - item: "FLOWER_POT"
+        amount: 48
+    actions: []
+  "14-10":
+    order: 10
+    title: "Сними чары в точиле - любое снаряжение"
+    description:
+      - "&7Цель: любое снаряжение"
+    icon: "GRINDSTONE"
+    type: DISENCHANT
+    target: 20
+    filter:
+      any: true
+      label: "любое снаряжение"
+    rewards:
+      - item: "PAPER"
+        amount: 162
+      - item: "COPPER_INGOT"
+        amount: 121
+      - item: "IRON_CHAIN"
+        amount: 81
+      - item: "PAINTING"
+        amount: 41
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 57
+    actions: []
+  "14-11":
+    order: 11
+    title: "Получи из камнереза - пурпурные плиты"
+    description:
+      - "&7Цель: пурпурные плиты"
+    icon: "PURPUR_SLAB"
+    type: STONECUT
+    target: 320
+    filter:
+      items: ["PURPUR_SLAB"]
+      label: "пурпурные плиты"
+    rewards:
+      - item: "POLISHED_BLACKSTONE_BRICKS"
+        amount: 106
+      - item: "POLISHED_ANDESITE"
+        amount: 69
+      - item: "OBSERVER"
+        amount: 32
+      - item: "PISTON"
+        amount: 24
+    actions: []
+  "14-12":
+    order: 12
+    title: "Нанеси на знамя - любой слой"
+    description:
+      - "&7Цель: любой слой"
+    icon: "LOOM"
+    type: LOOM
+    target: 20
+    filter:
+      any: true
+      label: "любой слой"
+    rewards:
+      - item: "CANDLE"
+        amount: 184
+      - item: "WHITE_WOOL"
+        amount: 138
+      - item: "DARK_OAK_PLANKS"
+        amount: 92
+      - item: "DEEPSLATE_BRICKS"
+        amount: 48
+    actions: []
+  "14-13":
+    order: 13
+    title: "Нанеси отделку - изумруд"
+    description:
+      - "&7Цель: изумруд"
+    icon: "SMITHING_TABLE"
+    type: TRIM
+    target: 4
+    filter:
+      trim-materials: ["EMERALD"]
+      label: "изумруд"
+    rewards:
+      - item: "LAPIS_LAZULI"
+        amount: 291
+      - item: "AMETHYST_SHARD"
+        amount: 189
+      - item: "BLACK_DYE"
+        amount: 126
+      - item: "OCHRE_FROGLIGHT"
+        amount: 24
+      - item: "DIAMOND"
+        amount: 15
+    actions: []
+  "14-14":
+    order: 14
+    title: "Скопируй карты - любые заполненные карты разных ID"
+    description:
+      - "&7Цель: любые заполненные карты разных ID"
+    icon: "CARTOGRAPHY_TABLE"
+    type: COPY_MAP
+    target: 14
+    filter:
+      any: true
+      label: "любые заполненные карты разных ID"
+    rewards:
+      - item: "LANTERN"
+        amount: 162
+      - item: "FLOWER_POT"
+        amount: 121
+      - item: "SPRUCE_PLANKS"
+        amount: 81
+      - item: "BRICKS"
+        amount: 41
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 57
+    actions: []
+  "14-15":
+    order: 15
+    title: "Подпиши книги - 3 страницы"
+    description:
+      - "&7Цель: 3 страницы"
+    icon: "WRITABLE_BOOK"
+    type: SIGN_BOOK
+    target: 20
+    filter:
+      min-pages: 3
+      label: "3 страницы"
+    rewards:
+      - item: "IRON_CHAIN"
+        amount: 218
+      - item: "PAINTING"
+        amount: 163
+      - item: "POLISHED_ANDESITE"
+        amount: 109
+      - item: "CALCITE"
+        amount: 56
+    actions: []
+  "14-16":
+    order: 16
+    title: "Добудь - глубинная лазуритовая руда"
+    description:
+      - "&7Цель: глубинная лазуритовая руда"
+    icon: "DEEPSLATE_LAPIS_ORE"
+    type: MINE
+    target: 240
+    filter:
+      items: ["DEEPSLATE_LAPIS_ORE"]
+      label: "глубинная лазуритовая руда"
+    rewards:
+      - item: "CALCITE"
+        amount: 109
+      - item: "GLASS"
+        amount: 81
+      - item: "REDSTONE"
+        amount: 54
+      - item: "STICKY_PISTON"
+        amount: 29
+      - item: "DIAMOND"
+        amount: 6
+    actions: []
+  "14-17":
+    order: 17
+    title: "Поставь - пурпурные блоки"
+    description:
+      - "&7Цель: пурпурные блоки"
+    icon: "PURPUR_BLOCK"
+    type: PLACE
+    target: 320
+    filter:
+      items: ["PURPUR_BLOCK"]
+      label: "пурпурные блоки"
+    rewards:
+      - item: "DARK_OAK_PLANKS"
+        amount: 92
+      - item: "DEEPSLATE_BRICKS"
+        amount: 69
+      - item: "REPEATER"
+        amount: 46
+      - item: "TARGET"
+        amount: 24
+    actions: []
+  "14-18":
+    order: 18
+    title: "Посади - пшеница"
+    description:
+      - "&7Цель: пшеница"
+    icon: "WHEAT"
+    type: PLANT
+    target: 240
+    filter:
+      items: ["WHEAT"]
+      label: "пшеница"
+    rewards:
+      - item: "HAY_BLOCK"
+        amount: 100
+      - item: "LEAD"
+        amount: 75
+      - item: "COOKED_CHICKEN"
+        amount: 50
+      - item: "COOKED_BEEF"
+        amount: 27
+    actions: []
+  "14-19":
+    order: 19
+    title: "Собери зрелыми - адский нарост"
+    description:
+      - "&7Цель: адский нарост"
+    icon: "NETHER_WART"
+    type: HARVEST
+    target: 240
+    filter:
+      items: ["NETHER_WART"]
+      label: "адский нарост"
+    rewards:
+      - item: "HONEYCOMB"
+        amount: 100
+      - item: "WHEAT"
+        amount: 75
+      - item: "BAKED_POTATO"
+        amount: 50
+      - item: "COOKED_COD"
+        amount: 27
+    actions: []
+  "14-20":
+    order: 20
+    title: "Вырасти костной мукой - тёмный дуб"
+    description:
+      - "&7Цель: тёмный дуб"
+    icon: "BONE_MEAL"
+    type: GROW_TREE
+    target: 20
+    filter:
+      tree-types: ["DARK_OAK"]
+      label: "тёмный дуб"
+    rewards:
+      - item: "COCOA_BEANS"
+        amount: 132
+      - item: "CARROT"
+        amount: 99
+      - item: "PUMPKIN_PIE"
+        amount: 66
+      - item: "GOLDEN_CARROT"
+        amount: 33
+    actions: []
+  "14-21":
+    order: 21
+    title: "Вспаши - любая подходящая земля"
+    description:
+      - "&7Цель: любая подходящая земля"
+    icon: "IRON_HOE"
+    type: TILL
+    target: 240
+    filter:
+      items: ["DIRT", "GRASS_BLOCK", "DIRT_PATH", "COARSE_DIRT", "ROOTED_DIRT"]
+      label: "любая подходящая земля"
+    rewards:
+      - item: "BONE_MEAL"
+        amount: 99
+      - item: "KELP"
+        amount: 60
+      - item: "COOKED_PORKCHOP"
+        amount: 40
+      - item: "GOLDEN_APPLE"
+        amount: 4
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 28
+    actions: []
+  "14-22":
+    order: 22
+    title: "Обтеши топором - тёмный дуб"
+    description:
+      - "&7Цель: тёмный дуб"
+    icon: "IRON_AXE"
+    type: STRIP
+    target: 160
+    filter:
+      items: ["STRIPPED_DARK_OAK_LOG", "STRIPPED_DARK_OAK_WOOD"]
+      label: "тёмный дуб"
+    rewards:
+      - item: "SMOOTH_QUARTZ"
+        amount: 92
+      - item: "STONE_BRICKS"
+        amount: 69
+      - item: "RAIL"
+        amount: 46
+      - item: "COMPARATOR"
+        amount: 24
+    actions: []
+  "14-23":
+    order: 23
+    title: "Натри воском - медные плиты"
+    description:
+      - "&7Цель: медные плиты"
+    icon: "HONEYCOMB"
+    type: WAX
+    target: 80
+    filter:
+      items: ["CUT_COPPER_SLAB", "EXPOSED_CUT_COPPER_SLAB", "WEATHERED_CUT_COPPER_SLAB", "OXIDIZED_CUT_COPPER_SLAB"]
+      label: "медные плиты"
+    rewards:
+      - item: "TUFF_BRICKS"
+        amount: 100
+      - item: "SPRUCE_PLANKS"
+        amount: 75
+      - item: "REDSTONE"
+        amount: 50
+      - item: "STICKY_PISTON"
+        amount: 27
+    actions: []
+  "14-24":
+    order: 24
+    title: "Сними окисление топором - медные плиты"
+    description:
+      - "&7Цель: медные плиты"
+    icon: "OXIDIZED_COPPER"
+    type: SCRAPE
+    target: 80
+    filter:
+      items: ["CUT_COPPER_SLAB", "EXPOSED_CUT_COPPER_SLAB", "WEATHERED_CUT_COPPER_SLAB", "OXIDIZED_CUT_COPPER_SLAB"]
+      label: "медные плиты"
+    rewards:
+      - item: "POLISHED_BLACKSTONE_BRICKS"
+        amount: 109
+      - item: "POLISHED_ANDESITE"
+        amount: 81
+      - item: "REPEATER"
+        amount: 54
+      - item: "TARGET"
+        amount: 29
+    actions: []
+  "14-25":
+    order: 25
+    title: "Наполни пустое ведро - лава"
+    description:
+      - "&7Цель: лава"
+    icon: "LAVA_BUCKET"
+    type: BUCKET_FILL
+    target: 60
+    filter:
+      items: ["LAVA_BUCKET"]
+      label: "лава"
+    rewards:
+      - item: "PRISMARINE_CRYSTALS"
+        amount: 92
+      - item: "DRIED_KELP_BLOCK"
+        amount: 69
+      - item: "DARK_OAK_PLANKS"
+        amount: 46
+      - item: "DEEPSLATE_BRICKS"
+        amount: 24
+    actions: []
+  "14-26":
+    order: 26
+    title: "Выпусти из ведра - любой из четырёх видов"
+    description:
+      - "&7Цель: любой из четырёх видов"
+    icon: "COD_BUCKET"
+    type: FISH_RELEASE
+    target: 20
+    filter:
+      items: ["COD_BUCKET", "SALMON_BUCKET", "PUFFERFISH_BUCKET", "TROPICAL_FISH_BUCKET"]
+      label: "любой из четырёх видов"
+    rewards:
+      - item: "SAND"
+        amount: 168
+      - item: "KELP"
+        amount: 126
+      - item: "STONE_BRICKS"
+        amount: 84
+      - item: "SANDSTONE"
+        amount: 42
+    actions: []
+  "14-27":
+    order: 27
+    title: "Разожги огнивом - любой"
+    description:
+      - "&7Цель: любой"
+    icon: "FLINT_AND_STEEL"
+    type: IGNITE
+    target: 60
+    filter:
+      items: ["CAMPFIRE", "SOUL_CAMPFIRE"]
+      label: "любой"
+    rewards:
+      - item: "LANTERN"
+        amount: 84
+      - item: "ARROW"
+        amount: 63
+      - item: "BREAD"
+        amount: 42
+      - item: "COOKED_SALMON"
+        amount: 21
+    actions: []
+  "14-28":
+    order: 28
+    title: "Погаси лопатой - любой"
+    description:
+      - "&7Цель: любой"
+    icon: "IRON_SHOVEL"
+    type: EXTINGUISH
+    target: 60
+    filter:
+      items: ["CAMPFIRE", "SOUL_CAMPFIRE"]
+      label: "любой"
+    rewards:
+      - item: "GLOW_INK_SAC"
+        amount: 73
+      - item: "BREAD"
+        amount: 55
+      - item: "COOKED_CHICKEN"
+        amount: 36
+      - item: "COOKED_BEEF"
+        amount: 20
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 26
+    actions: []
+  "14-29":
+    order: 29
+    title: "Выуди - любая рыба"
+    description:
+      - "&7Цель: любая рыба"
+    icon: "FISHING_ROD"
+    type: FISH
+    target: 60
+    filter:
+      items: ["COD", "SALMON", "PUFFERFISH", "TROPICAL_FISH"]
+      label: "любая рыба"
+    rewards:
+      - item: "PRISMARINE_SHARD"
+        amount: 168
+      - item: "COOKED_SALMON"
+        amount: 126
+      - item: "TERRACOTTA"
+        amount: 84
+      - item: "DARK_OAK_PLANKS"
+        amount: 42
+    actions: []
+  "14-30":
+    order: 30
+    title: "Победи - шалкер или эндермен"
+    description:
+      - "&7Цель: шалкер или эндермен"
+    icon: "IRON_SWORD"
+    type: KILL
+    target: 100
+    filter:
+      entities: ["SHULKER", "ENDERMAN"]
+      label: "шалкер или эндермен"
+    rewards:
+      - item: "GOLDEN_CARROT"
+        amount: 249
+      - item: "ENDER_PEARL"
+        amount: 24
+      - item: "PUMPKIN_PIE"
+        amount: 78
+      - item: "COOKED_CHICKEN"
+        amount: 39
+    actions: []
+  "14-31":
+    order: 31
+    title: "Заблокируй щитом - стрела разбойника"
+    description:
+      - "&7Цель: стрела разбойника"
+    icon: "SHIELD"
+    type: BLOCK_SHIELD
+    target: 60
+    filter:
+      entities: ["PILLAGER"]
+      label: "стрела разбойника"
+    rewards:
+      - item: "FIREWORK_ROCKET"
+        amount: 96
+        meta:
+          firework-power: 1
+          no-explosion: true
+      - item: "GOLDEN_APPLE"
+        amount: 4
+      - item: "COOKED_PORKCHOP"
+        amount: 197
+      - item: "BAKED_POTATO"
+        amount: 33
+    actions: []
+  "14-32":
+    order: 32
+    title: "Попади стрелой - от 20 блоков"
+    description:
+      - "&7Цель: от 20 блоков"
+    icon: "TARGET"
+    type: TARGET
+    target: 60
+    filter:
+      min-distance: 20
+      label: "от 20 блоков"
+    rewards:
+      - item: "DISPENSER"
+        amount: 92
+      - item: "REDSTONE_LAMP"
+        amount: 69
+      - item: "POLISHED_BLACKSTONE_BRICKS"
+        amount: 46
+      - item: "POLISHED_ANDESITE"
+        amount: 24
+    actions: []
+  "14-33":
+    order: 33
+    title: "Отрази ударом - любой удар"
+    description:
+      - "&7Цель: любой удар"
+    icon: "FIRE_CHARGE"
+    type: REFLECT
+    target: 16
+    filter:
+      any: true
+      label: "любой удар"
+    rewards:
+      - item: "NETHER_WART"
+        amount: 235
+      - item: "BLAZE_POWDER"
+        amount: 176
+      - item: "GLISTERING_MELON_SLICE"
+        amount: 117
+      - item: "FLINT"
+        amount: 60
+    actions: []
+  "14-34":
+    order: 34
+    title: "Спасись тотемом - любой смертельный урон"
+    description:
+      - "&7Цель: любой смертельный урон"
+    icon: "TOTEM_OF_UNDYING"
+    type: TOTEM
+    target: 4
+    filter:
+      any: true
+      label: "любой смертельный урон"
+    rewards:
+      - item: "TORCH"
+        amount: 252
+      - item: "SCAFFOLDING"
+        amount: 189
+      - item: "BAKED_POTATO"
+        amount: 126
+      - item: "COOKED_COD"
+        amount: 63
+      - item: "DIAMOND"
+        amount: 15
+    actions: []
+  "14-35":
+    order: 35
+    title: "Приручи - любые приручаемые"
+    description:
+      - "&7Цель: любые приручаемые"
+    icon: "BONE"
+    type: TAME
+    target: 20
+    filter:
+      any: true
+      label: "любые приручаемые"
+    rewards:
+      - item: "POTATO"
+        amount: 157
+      - item: "APPLE"
+        amount: 117
+      - item: "PUMPKIN_PIE"
+        amount: 78
+      - item: "GOLDEN_CARROT"
+        amount: 41
+      - item: "DIAMOND"
+        amount: 6
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 57
+    actions: []
+  "14-36":
+    order: 36
+    title: "Выведи - лиса или кролик"
+    description:
+      - "&7Цель: лиса или кролик"
+    icon: "WHEAT"
+    type: BREED
+    target: 20
+    filter:
+      entities: ["FOX", "RABBIT"]
+      label: "лиса или кролик"
+    rewards:
+      - item: "HAY_BLOCK"
+        amount: 206
+      - item: "LEAD"
+        amount: 126
+      - item: "COOKED_PORKCHOP"
+        amount: 84
+      - item: "GOLDEN_APPLE"
+        amount: 4
+    actions: []
+  "14-37":
+    order: 37
+    title: "Постриги - фиолетовые"
+    description:
+      - "&7Цель: фиолетовые"
+    icon: "SHEARS"
+    type: SHEAR
+    target: 60
+    filter:
+      dye-colors: ["PURPLE"]
+      label: "фиолетовые"
+    rewards:
+      - item: "HONEYCOMB"
+        amount: 92
+      - item: "WHEAT"
+        amount: 69
+      - item: "BREAD"
+        amount: 46
+      - item: "COOKED_SALMON"
+        amount: 24
+    actions: []
+  "14-38":
+    order: 38
+    title: "Окрась - зелёный"
+    description:
+      - "&7Цель: зелёный"
+    icon: "RED_DYE"
+    type: DYE
+    target: 20
+    filter:
+      dye-colors: ["GREEN"]
+      label: "зелёный"
+    rewards:
+      - item: "PAPER"
+        amount: 92
+      - item: "MOSS_BLOCK"
+        amount: 69
+      - item: "DARK_OAK_PLANKS"
+        amount: 46
+      - item: "DEEPSLATE_BRICKS"
+        amount: 24
+    actions: []
+  "14-39":
+    order: 39
+    title: "Надои - корова"
+    description:
+      - "&7Цель: корова"
+    icon: "MILK_BUCKET"
+    type: MILK
+    target: 40
+    filter:
+      entities: ["COW"]
+      label: "корова"
+    rewards:
+      - item: "BONE_MEAL"
+        amount: 92
+      - item: "KELP"
+        amount: 69
+      - item: "BAKED_POTATO"
+        amount: 46
+      - item: "COOKED_COD"
+        amount: 24
+    actions: []
+  "14-40":
+    order: 40
+    title: "Собери мёд - любой улей"
+    description:
+      - "&7Цель: любой улей"
+    icon: "HONEY_BOTTLE"
+    type: HONEY
+    target: 20
+    filter:
+      items: ["BEEHIVE", "BEE_NEST"]
+      label: "любой улей"
+    rewards:
+      - item: "PUMPKIN_SEEDS"
+        amount: 132
+      - item: "SWEET_BERRIES"
+        amount: 99
+      - item: "PUMPKIN_PIE"
+        amount: 66
+      - item: "GOLDEN_CARROT"
+        amount: 33
+    actions: []
+  "14-41":
+    order: 41
+    title: "Вылечи - в Верхнем мире"
+    description:
+      - "&7Цель: в Верхнем мире"
+    icon: "GOLDEN_APPLE"
+    type: CURE
+    target: 8
+    filter:
+      require-overworld: true
+      label: "в Верхнем мире"
+    rewards:
+      - item: "FIREWORK_ROCKET"
+        amount: 96
+        meta:
+          firework-power: 1
+          no-explosion: true
+      - item: "GOLDEN_APPLE"
+        amount: 4
+      - item: "COOKED_PORKCHOP"
+        amount: 467
+      - item: "BAKED_POTATO"
+        amount: 63
+      - item: "DIAMOND"
+        amount: 12
+    actions: []
+  "14-42":
+    order: 42
+    title: "Соверши покупку или продажу - библиотекарь"
+    description:
+      - "&7Цель: библиотекарь"
+    icon: "EMERALD"
+    type: TRADE
+    target: 60
+    filter:
+      professions: ["LIBRARIAN"]
+      label: "библиотекарь"
+    rewards:
+      - item: "GOLD_INGOT"
+        amount: 115
+      - item: "IRON_INGOT"
+        amount: 86
+      - item: "CANDLE"
+        amount: 57
+      - item: "WHITE_WOOL"
+        amount: 31
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 41
+    actions: []
+  "14-43":
+    order: 43
+    title: "Закончи бартер - пиглин"
+    description:
+      - "&7Цель: пиглин"
+    icon: "GOLD_INGOT"
+    type: BARTER
+    target: 20
+    filter:
+      any: true
+      label: "пиглин"
+    rewards:
+      - item: "FERMENTED_SPIDER_EYE"
+        amount: 178
+      - item: "GLASS_BOTTLE"
+        amount: 96
+      - item: "REDSTONE"
+        amount: 78
+      - item: "COAL"
+        amount: 41
+    actions: []
+  "14-44":
+    order: 44
+    title: "Сдай с изъятием - чернит"
+    description:
+      - "&7Цель: чернит"
+    icon: "BLACKSTONE"
+    type: TURN_IN
+    target: 320
+    filter:
+      items: ["BLACKSTONE"]
+      label: "чернит"
+    rewards:
+      - item: "COAL"
+        amount: 117
+      - item: "STRING"
+        amount: 88
+      - item: "LANTERN"
+        amount: 58
+      - item: "FLOWER_POT"
+        amount: 31
+      - item: "DIAMOND"
+        amount: 12
+    actions: []
+  "14-45":
+    order: 45
+    title: "Проспись до утра - Верхний мир"
+    description:
+      - "&7Цель: Верхний мир"
+    icon: "RED_BED"
+    type: SLEEP
+    target: 20
+    filter:
+      require-overworld: true
+      label: "Верхний мир"
+    rewards:
+      - item: "PUMPKIN_PIE"
+        amount: 184
+      - item: "GOLDEN_CARROT"
+        amount: 138
+      - item: "COCOA_BEANS"
+        amount: 92
+      - item: "CARROT"
+        amount: 48
+    actions: []
+  "14-46":
+    order: 46
+    title: "Перейди через портал - в любом направлении через портал Нижнего мира"
+    description:
+      - "&7Цель: в любом направлении через портал Нижнего мира"
+    icon: "OBSIDIAN"
+    type: PORTAL
+    target: 20
+    filter:
+      portal-direction: "ANY_NETHER"
+      label: "в любом направлении через портал Нижнего мира"
+    rewards:
+      - item: "FIREWORK_ROCKET"
+        amount: 96
+        meta:
+          firework-power: 1
+          no-explosion: true
+      - item: "GOLDEN_APPLE"
+        amount: 4
+      - item: "COOKED_PORKCHOP"
+        amount: 278
+      - item: "BAKED_POTATO"
+        amount: 42
+    actions: []
+  "14-47":
+    order: 47
+    title: "Посети - биомы любых измерений"
+    description:
+      - "&7Цель: биомы любых измерений"
+    icon: "COMPASS"
+    type: BIOME
+    target: 20
+    filter:
+      biome-scope: "ANY"
+      label: "биомы любых измерений"
+    rewards:
+      - item: "LANTERN"
+        amount: 201
+      - item: "ARROW"
+        amount: 151
+      - item: "BREAD"
+        amount: 100
+      - item: "COOKED_SALMON"
+        amount: 52
+    actions: []
+  "14-48":
+    order: 48
+    title: "Проедь - лодка"
+    description:
+      - "&7Цель: лодка"
+    icon: "MINECART"
+    type: RIDE
+    target: 2000
+    filter:
+      vehicle-type: "BOAT"
+      label: "лодка"
+    rewards:
+      - item: "RAIL"
+        amount: 84
+      - item: "COMPARATOR"
+        amount: 63
+      - item: "SANDSTONE"
+        amount: 42
+      - item: "TUFF_BRICKS"
+        amount: 21
+    actions: []
+  "14-49":
+    order: 49
+    title: "Пролети на элитрах - любой мир"
+    description:
+      - "&7Цель: любой мир"
+    icon: "ELYTRA"
+    type: GLIDE
+    target: 3000
+    filter:
+      any: true
+      label: "любой мир"
+    rewards:
+      - item: "TORCH"
+        amount: 115
+      - item: "SCAFFOLDING"
+        amount: 86
+      - item: "BAKED_POTATO"
+        amount: 57
+      - item: "COOKED_COD"
+        amount: 31
+      - item: "EXPERIENCE_BOTTLE"
+        amount: 41
+    actions: []
+  "14-50":
+    order: 50
+    title: "Запусти музыку - любая пластинка"
+    description:
+      - "&7Цель: любая пластинка"
+    icon: "JUKEBOX"
+    type: JUKEBOX
+    target: 12
+    filter:
+      any: true
+      label: "любая пластинка"
+    rewards:
+      - item: "IRON_CHAIN"
+        amount: 184
+      - item: "PAINTING"
+        amount: 138
+      - item: "CALCITE"
+        amount: 92
+      - item: "GLASS"
+        amount: 48
+    actions: []
