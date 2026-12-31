@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12100d">
+  <title>JQuests - 14 этапов и 700 квестов для Paper и Folia</title>
+  <meta name="description" content="Интерактивный справочник плагина JQuests: 14 этапов по 50 заданий, живое превью боссбара и уведомлений, очередь наград, 50 механик, конструктор config.yml и загрузка релизов с GitHub.">
+  <link rel="icon" type="image/png" href="assets/tex/emerald.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261231b">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Перейти к содержимому</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand" aria-label="JQuests - наверх">
+        <svg class="brand-mark" viewBox="0 0 20 20" width="22" height="22" aria-hidden="true">
+          <rect x="2" y="2" width="16" height="16" fill="#463628"/>
+          <rect x="2" y="2" width="16" height="5" fill="#5fb841"/>
+          <rect x="2" y="2" width="16" height="2" fill="#82dc62"/>
+          <rect x="6" y="9" width="8" height="2" fill="#e6b450"/>
+          <rect x="6" y="13" width="5" height="2" fill="#c2b8a6"/>
+          <rect x="13" y="13" width="2" height="2" fill="#7cd459"/>
+        </svg>
+        <span class="brand-wordmark" translate="no">J<span>Quests</span></span>
+      </a>
+
+      <nav class="top-nav" aria-label="Разделы">
+        <a href="#hud-sim">В игре</a>
+        <a href="#workbench">Этапы</a>
+        <a href="#systems">Системы</a>
+        <a href="#all-types">Все 50</a>
+        <a href="#commands">Консоль</a>
+      </nav>
+
+      <div class="dl-split dl-split-sm" data-dl-widget>
+        <a class="mc-btn mc-btn-grass btn-sm dl-main js-dl-latest" href="https://github.com/JavaRoot1337/JQuests/releases/latest">Скачать</a>
+        <button type="button" class="mc-btn mc-btn-grass btn-sm dl-caret" aria-label="Выбрать версию" aria-expanded="false" aria-haspopup="menu">
+          <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+            <path d="M4 6l4 4 4-4"/>
+          </svg>
+        </button>
+        <div class="dl-menu dl-menu-right" role="menu" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="xp-rail" aria-hidden="true"><div class="xp-fill" id="xpFill"></div></div>
+  </header>
+
+  <main class="page" id="mainContent">
+    <span id="top" class="anchor-top" aria-hidden="true"></span>
+
+    <section class="hero-stage">
+      <div class="hero-copy">
+        <div class="name-tags" aria-label="Параметры плагина">
+          <span class="meta-chip" translate="no">
+            <img class="pix" src="assets/tex/name_tag.png" alt="" width="16" height="16">
+            <span>Paper / Folia 26.2</span>
+          </span>
+          <span class="meta-chip" translate="no">
+            <img class="pix" src="assets/tex/copper_ingot.png" alt="" width="16" height="16">
+            <span>Java 25+</span>
+          </span>
+          <span class="meta-chip">
+            <img class="pix" src="assets/tex/emerald.png" alt="" width="16" height="16">
+            <span>Без ресурспака</span>
+          </span>
+        </div>
+
+        <h1 class="hero-title" translate="no">J<span>Quests</span></h1>
+        <p class="hero-lead">Этапная система квестов для выживания: 14 этапов по 50 заданий, боссбар, защищённая очередь наград и анти-абуз. Работает на Paper и Folia с SQLite или MySQL из коробки.</p>
+
+        <div class="hero-actions">
+          <div class="dl-split" data-dl-widget>
+            <a class="mc-btn mc-btn-grass dl-main js-dl-latest" href="https://github.com/JavaRoot1337/JQuests/releases/latest">Скачать</a>
+            <button type="button" class="mc-btn mc-btn-grass dl-caret" aria-label="Выбрать версию" aria-expanded="false" aria-haspopup="menu">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+                <path d="M4 6l4 4 4-4"/>
+              </svg>
+            </button>
+            <div class="dl-menu" role="menu" aria-hidden="true"></div>
+          </div>
+          <a class="mc-btn mc-btn-stone" href="#workbench">Открыть этапы</a>
+          <a class="hero-gh-link" href="https://github.com/JavaRoot1337/JQuests" target="_blank" rel="noopener">GitHub</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>14</strong>
+            <span>этапов</span>
+          </div>
+          <div>
+            <strong>700</strong>
+            <span>квестов</span>
+          </div>
+          <div>
+            <strong>50</strong>
+            <span>механик</span>
+          </div>
+          <div>
+            <strong>3&nbsp;081</strong>
+            <span>наград</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-atlas" aria-label="Быстрый переход по 14 этапам">
+        <div class="atlas-head">
+          <span>Быстрый выбор этапа</span>
+          <span class="atlas-count">14 слотов</span>
+        </div>
+        <div class="atlas-grid" id="heroAtlasGrid"></div>
+        <div class="atlas-caption" id="heroAtlasCaption">
+          <strong id="heroAtlasTitle">Этап 1: Большой Заказ</strong>
+          <span id="heroAtlasDesc">50 заданий · бонус 100%: алмазы, железные слитки, пузырьки опыта.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hud-sim">
+      <div class="section-head">
+        <div>
+          <h2>Как это выглядит в игре</h2>
+          <p class="section-sub">Переключай сценарии, чтобы увидеть боссбар, подсказки над хотбаром, очередь наград и уведомление об обновлении.</p>
+        </div>
+      </div>
+
+      <div class="sim-panel">
+        <div class="sim-tabs" role="tablist" aria-label="Сценарии интерфейса" id="hudTabs">
+          <div class="tab-indicator" aria-hidden="true"></div>
+          <button type="button" role="tab" class="sim-tab is-active" data-sim="bossbar" aria-selected="true">Боссбар</button>
+          <button type="button" role="tab" class="sim-tab" data-sim="actionbar" aria-selected="false">Над хотбаром</button>
+          <button type="button" role="tab" class="sim-tab" data-sim="complete" aria-selected="false">Закрытие</button>
+          <button type="button" role="tab" class="sim-tab" data-sim="stage" aria-selected="false">Новый этап</button>
+          <button type="button" role="tab" class="sim-tab" data-sim="rewards" aria-selected="false">Очередь наград</button>
+          <button type="button" role="tab" class="sim-tab" data-sim="update" aria-selected="false">Обновление</button>
+        </div>
+
+        <div class="sim-screen" id="simScreen">
+          <div class="sim-bossbar" id="simBossbar" hidden>
+            <div class="bb-label" id="simBossbarLabel"></div>
+            <div class="bb-track"><div class="bb-fill" id="simBossbarFill"></div></div>
+          </div>
+
+          <div class="sim-title-banner" id="simTitleBanner" hidden>
+            <strong id="simTitleMain"></strong>
+            <span id="simTitleSub"></span>
+          </div>
+
+          <div class="sim-center">
+            <div class="sim-stage-icon" id="simIconWrap">
+              <img class="pix" id="simIcon" src="assets/tex/baked_potato.png" alt="" width="48" height="48">
+              <div class="sim-sparks" id="simSparks" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="sim-chat" id="simChat" hidden></div>
+
+          <div class="sim-hud-bottom">
+            <div class="sim-actionbar" id="simActionbar"></div>
+            <div class="sim-vitals">
+              <div class="sim-hearts" id="simHearts" aria-hidden="true"></div>
+              <div class="sim-level" id="simLevel">18</div>
+              <div class="sim-hunger" id="simHunger" aria-hidden="true"></div>
+            </div>
+            <div class="sim-xp" aria-hidden="true"><div class="sim-xp-fill" id="simXpFill"></div></div>
+            <div class="sim-hotbar" id="simHotbar" aria-label="Хотбар"></div>
+          </div>
+        </div>
+
+        <div class="sim-foot">
+          <p id="simCaption"></p>
+          <button type="button" class="mc-btn mc-btn-stone btn-sm" id="simReplayBtn">Сыграть</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workbench">
+      <div class="section-head">
+        <div>
+          <h2>Инвентарь этапов</h2>
+          <p class="section-sub">Выбирай этап кликом или стрелками клавиатуры. Наведи на награду, чтобы увидеть название предмета.</p>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">Поиск этапа или задания</span>
+          <input type="search" id="stageSearch" placeholder="Поиск этапа ( / )" spellcheck="false" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="workbench">
+        <div class="wb-grid-wrap">
+          <div class="wb-grid-head">
+            <span>Стартовый набор</span>
+            <span id="wbCount">14 / 14</span>
+          </div>
+          <div class="wb-slots" id="wbSlots" role="listbox" aria-label="Этапы квестов"></div>
+          <p class="wb-empty" id="wbEmpty" hidden>По запросу ничего не найдено.</p>
+        </div>
+
+        <article class="wb-inspector" id="wbInspector" aria-live="polite">
+          <div class="insp-head">
+            <div class="insp-slot">
+              <img class="pix" id="inspIcon" src="assets/tex/iron_pickaxe.png" alt="" width="36" height="36" loading="lazy">
+            </div>
+            <div>
+              <span class="insp-kicker" id="inspKicker">Этап 1 из 14</span>
+              <h3 id="inspTitle">Большой Заказ</h3>
+            </div>
+          </div>
+
+          <div class="insp-meta" id="inspMeta"></div>
+
+          <div class="insp-block">
+            <h4>Бонус за 50 / 50</h4>
+            <div class="recipe-row" id="inspBonus"></div>
+          </div>
+
+          <div class="insp-block">
+            <h4>Примеры заданий этапа</h4>
+            <div class="quest-list" id="inspQuests"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="systems">
+      <div class="section-head">
+        <div>
+          <h2>Устройство плагина</h2>
+          <p class="section-sub">Всё построено вокруг честного выживания, защиты от дюпов и совместимости с Folia.</p>
+        </div>
+      </div>
+
+      <div class="bento-grid">
+        <button type="button" class="bento-card bento-wide" data-jump-tab="config">
+          <div class="bento-icon"><img class="pix" src="assets/tex/compass.png" alt="" width="28" height="28" loading="lazy"></div>
+          <div>
+            <h3>Порядок или порог 32 / 50</h3>
+            <p>В <code>config.yml</code> переключаются оба режима: строгий проход <code>N → N+1</code> или открытие следующего этапа после 32 заданий. Можно разрешить накопление прогресса сразу по всем открытым квестам.</p>
+          </div>
+        </button>
+
+        <button type="button" class="bento-card" data-jump-sim="rewards">
+          <div class="bento-icon"><img class="pix" src="assets/tex/chest_front.png" alt="" width="28" height="28" loading="lazy"></div>
+          <div>
+            <h3>Защищённая очередь наград</h3>
+            <p>Остаток при полном инвентаре уходит в <code>/quest rewards</code>. Выдача идёт по ключу <code>(season, uuid, reward_id)</code> с блокировками до завершения записи в БД.</p>
+          </div>
+        </button>
+
+        <button type="button" class="bento-card" data-jump-sim="bossbar">
+          <div class="bento-icon"><img class="pix" src="assets/tex/ender_eye.png" alt="" width="28" height="28" loading="lazy"></div>
+          <div>
+            <h3>Боссбар и личные настройки</h3>
+            <p>Закрепление ПКМ в меню или через <code>/quest track</code>. Игрок сам отключает боссбар, подсказки над хотбаром, звуки и авто-трек в <code>/quest settings</code>.</p>
+          </div>
+        </button>
+
+        <button type="button" class="bento-card" data-jump-tab="commands">
+          <div class="bento-icon"><img class="pix" src="assets/tex/deepslate_iron_ore.png" alt="" width="28" height="28" loading="lazy"></div>
+          <div>
+            <h3>Анти-абуз без лагов</h3>
+            <p>Поставленные игроками руды кешируются в памяти и не засчитываются повторно при добыче, без синхронного SQL на игровом потоке. Есть кулдауны на порталы и дойку.</p>
+          </div>
+        </button>
+
+        <button type="button" class="bento-card" data-jump-tab="papi">
+          <div class="bento-icon"><img class="pix" src="assets/tex/command_block_front.png" alt="" width="28" height="28" loading="lazy"></div>
+          <div>
+            <h3>SQLite WAL, MySQL и хуки</h3>
+            <p>По умолчанию работает локальный <code>SQLite WAL</code>, при желании подключается <code>MySQL / MariaDB</code> через HikariCP. Готовы мягкие хуки для <code>PlaceholderAPI</code> и <code>Vault</code>.</p>
+          </div>
+        </button>
+
+        <button type="button" class="bento-card bento-full" data-jump-sim="update">
+          <div class="bento-icon"><img class="pix" src="assets/tex/experience_bottle.png" alt="" width="28" height="28" loading="lazy"></div>
+          <div>
+            <h3>Проверка и обновление по команде</h3>
+            <p>Встроенный загрузчик проверяет релизы на GitHub при старте и по расписанию, уведомляет админов при входе и по <code>/jq update apply</code> безопасно скачивает новый JAR в <code>plugins/update/</code> с проверкой манифеста и SHA-256.</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <section class="section" id="all-types">
+      <div class="section-head">
+        <div>
+          <h2>Все 50 механик</h2>
+          <p class="section-sub">Каждое задание проверяет своё действие. Админы могут протестировать все типы в игре командой <code>/quest test</code>.</p>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">Поиск механики</span>
+          <input type="search" id="typeSearch" placeholder="Найти механику..." spellcheck="false" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="filter-bar" id="typeFilters" role="group" aria-label="Категории механик"></div>
+      <div class="types-grid" id="typesGrid"></div>
+      <p class="wb-empty" id="typesEmpty" hidden>Ни одной механики не найдено.</p>
+    </section>
+
+    <section class="section" id="setup">
+      <div class="section-head">
+        <div>
+          <h2>Быстрая установка</h2>
+          <p class="section-sub">Никаких дополнительных библиотек вручную - Paper сам подгрузит драйверы БД при первом старте.</p>
+        </div>
+      </div>
+
+      <div class="setup-grid">
+        <div class="setup-step">
+          <span class="step-num">01</span>
+          <h3>Скачай файл плагина</h3>
+          <p>Возьми свежий релиз из кнопки <strong>«Скачать»</strong> выше и положи <code>.jar</code> в папку <code>plugins/</code> сервера Paper или Folia 26.2.</p>
+        </div>
+        <div class="setup-step">
+          <span class="step-num">02</span>
+          <h3>Запусти сервер</h3>
+          <p>Плагин создаст <code>config.yml</code>, <code>message.yml</code>, 14 стартовых файлов <code>quests/quests_*.yml</code> и локальную базу <code>jquests.db</code>.</p>
+        </div>
+        <div class="setup-step">
+          <span class="step-num">03</span>
+          <h3>Настрой режим</h3>
+          <p>Выбери строгий или пороговый режим открытия этапов, включи при необходимости MySQL и проверь работу с Vault или PlaceholderAPI.</p>
+        </div>
+        <div class="setup-step">
+          <span class="step-num">04</span>
+          <h3>Открой меню в игре</h3>
+          <p>Игрокам доступна команда <code>/quest</code>, администраторам - <code>/jq reload</code>, <code>/quest test</code> и <code>/jq update check</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="commands">
+      <div class="section-head">
+        <div>
+          <h2>Консоль и конфиг</h2>
+          <p class="section-sub">Справочник команд, живой конструктор ключевых параметров <code>config.yml</code> и список плейсхолдеров.</p>
+        </div>
+      </div>
+
+      <div class="console-panel">
+        <div class="console-tabs" role="tablist" aria-label="Разделы консоли" id="consoleTabs">
+          <div class="tab-indicator" aria-hidden="true"></div>
+          <button type="button" role="tab" class="console-tab is-active" data-tab="commands" aria-selected="true">Команды</button>
+          <button type="button" role="tab" class="console-tab" data-tab="config" aria-selected="false">config.yml</button>
+          <button type="button" role="tab" class="console-tab" data-tab="papi" aria-selected="false">PlaceholderAPI</button>
+        </div>
+
+        <div class="console-pane is-active" id="pane-commands" role="tabpanel">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Команда</th>
+                  <th>Право</th>
+                  <th>Описание</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><code>/quest</code>, <code>/quests</code></td><td><code>jquests.use</code></td><td>Открывает главное меню этапов.</td></tr>
+                <tr><td><code>/quest track &lt;id|off&gt;</code></td><td><code>jquests.use</code></td><td>Закрепляет или снимает квест с боссбара.</td></tr>
+                <tr><td><code>/quest rewards</code></td><td><code>jquests.use</code></td><td>Открывает очередь невыданных наград.</td></tr>
+                <tr><td><code>/quest top</code></td><td><code>jquests.use</code></td><td>Показывает топ игроков текущего сезона.</td></tr>
+                <tr><td><code>/quest settings</code></td><td><code>jquests.use</code></td><td>Открывает личные переключатели HUD и звуков.</td></tr>
+                <tr><td><code>/quest toggle &lt;тип&gt;</code></td><td><code>jquests.use</code></td><td>Переключает <code>bossbar</code>, <code>actionbar</code>, <code>sounds</code> или <code>auto</code>.</td></tr>
+                <tr><td><code>/quest test</code></td><td><code>jquests.admin</code></td><td>Меню быстрой проверки всех 50 механик без наград.</td></tr>
+                <tr><td><code>/jq reload</code></td><td><code>jquests.admin</code></td><td>Перезагружает конфиги, сообщения и файлы этапов.</td></tr>
+                <tr><td><code>/jq info [игрок]</code></td><td><code>jquests.admin</code></td><td>Сводка по сезону, базе или прогрессу игрока.</td></tr>
+                <tr><td><code>/jq progress &lt;игрок&gt; &lt;id&gt; &lt;set|add&gt; &lt;n&gt;</code></td><td><code>jquests.admin</code></td><td>Устанавливает или добавляет прогресс задания.</td></tr>
+                <tr><td><code>/jq complete &lt;игрок&gt; &lt;id&gt;</code></td><td><code>jquests.admin</code></td><td>Принудительно закрывает квест с выдачей награды.</td></tr>
+                <tr><td><code>/jq reset &lt;игрок&gt; &lt;id|stage N|all&gt;</code></td><td><code>jquests.admin</code></td><td>Сбрасывает прогресс, награды и анти-абуз ключи.</td></tr>
+                <tr><td><code>/jq reward &lt;игрок&gt; &lt;reward_id&gt;</code></td><td><code>jquests.admin</code></td><td>Отправляет награду квеста или этапа в очередь игрока.</td></tr>
+                <tr><td><code>/jq season &lt;info|set &lt;id&gt;&gt;</code></td><td><code>jquests.admin</code></td><td>Показывает или переключает текущий сезон.</td></tr>
+                <tr><td><code>/jq update [check|apply]</code></td><td><code>jquests.update</code></td><td>Проверяет релизы на GitHub и скачивает JAR в <code>plugins/update/</code>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="console-pane" id="pane-config" role="tabpanel" hidden>
+          <div class="cfg-builder">
+            <div class="cfg-controls">
+              <div class="cfg-head">
+                <span>Параметры config.yml</span>
+                <span class="cfg-count" id="cfgCount">0 / 0</span>
+              </div>
+              <div class="cfg-toggles" id="cfgToggles"></div>
+            </div>
+            <div class="cfg-output">
+              <div class="cfg-out-head">
+                <span>Собранный фрагмент</span>
+                <button type="button" class="mc-btn mc-btn-stone btn-sm" id="cfgCopyBtn">Скопировать</button>
+              </div>
+              <pre class="yaml-pre" id="cfgYaml"></pre>
+            </div>
+          </div>
+        </div>
+
+        <div class="console-pane" id="pane-papi" role="tabpanel" hidden>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Плейсхолдер</th>
+                  <th>Что возвращает</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><code>%jquests_season%</code></td><td>Идентификатор активного сезона.</td></tr>
+                <tr><td><code>%jquests_total%</code></td><td>Общее число загруженных квестов.</td></tr>
+                <tr><td><code>%jquests_completed%</code></td><td>Количество закрытых квестов у игрока.</td></tr>
+                <tr><td><code>%jquests_percent%</code></td><td>Процент прохождения сезона (с точностью до 0.1).</td></tr>
+                <tr><td><code>%jquests_stage_current%</code></td><td>Номер последнего открытого этапа игрока.</td></tr>
+                <tr><td><code>%jquests_stage_completed_N%</code></td><td>Число закрытых заданий в этапе <code>N</code>.</td></tr>
+                <tr><td><code>%jquests_pending_rewards%</code></td><td>Количество записей в очереди наград игрока.</td></tr>
+                <tr><td><code>%jquests_tracked_title%</code></td><td>Название закреплённого или следующего доступного квеста.</td></tr>
+                <tr><td><code>%jquests_tracked_progress%</code></td><td>Текущий прогресс отслеживаемого квеста.</td></tr>
+                <tr><td><code>%jquests_tracked_target%</code></td><td>Цель отслеживаемого квеста.</td></tr>
+                <tr><td><code>%jquests_top_name_N%</code></td><td>Ник игрока на позиции <code>N</code> в топе сезона.</td></tr>
+                <tr><td><code>%jquests_top_value_N%</code></td><td>Число закрытых квестов у игрока на позиции <code>N</code>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="grass-ribbon" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong translate="no">JQuests</strong>
+        <span>Paper &amp; Folia · Java 25+</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/JavaRoot1337/JQuests/releases" target="_blank" rel="noopener">Релизы</a>
+        <a href="https://github.com/JavaRoot1337/JQuests" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="item-tooltip" id="itemTooltip" role="tooltip" hidden></div>
+
+  <script src="app.js?v=20261231b"></script>
+</body>
+</html>
