@@ -1,0 +1,302 @@
+# общие сообщения
+general:
+  no-permission: "&#E06C75Нет прав."
+  players-only: "&#E06C75Команда доступна только игрокам."
+  profile-loading: "&7Профиль ещё загружается, подожди секунду."
+  player-not-found: "&#E06C75Игрок %player% не найден."
+  quest-not-found: "&#E06C75Квест %id% не найден."
+  stage-not-found: "&#E06C75Этап %stage% не найден."
+  quest-locked: "&#E06C75Сначала закрой предыдущие задания."
+  stage-locked: "&#E06C75Сначала открой этот этап."
+  invalid-number: "&#E06C75Укажи корректное число."
+
+# боссбар и уведомления о прогрессе
+bossbar:
+  title: "&#E6B450%stage%-%order% &f%title% &8| &#6DD17A%progress%&7/&f%target% &8(%percent%%)"
+  pinned-set: "&#6DD17AКвест закреплён: &f%title%"
+  pinned-clear: "&7Закрепление снято."
+  track-usage: "&7Использование: /quest track <id|off>"
+
+progress:
+  actionbar: "&#E6B450%title% &8| &#6DD17A%progress%&7/&f%target% &8(+%delta%)"
+  quest-complete: "&#6DD17AКвест закрыт: &f%title% &8(%id%)"
+  quest-complete-title: "&#6DD17AКвест закрыт"
+  quest-complete-subtitle: "&f%title%"
+  stage-unlock: "&#E6B450Открыт этап %stage%: &f%title%"
+  stage-complete: "&#E6B450Этап %stage% закрыт на 100%: &f%title%"
+  stage-complete-title: "&#E6B450Этап %stage% закрыт"
+  stage-complete-subtitle: "&f%title%"
+  stage-complete-broadcast: "&#E6B450%player% &7закрыл этап &f%stage% - %title% &7на 100%."
+
+# награды и очередь
+rewards:
+  delivered: "&7Награда выдана: &f%items%"
+  queued: "&#E6B450Часть наград ушла в очередь (&f%count%&e). Забери в &f/quest rewards"
+  pending-join: "&#E6B450В очереди ждут награды (&f%count%&e). Команда: &f/quest rewards"
+  claimed-one: "&#6DD17AПолучено: &f%item% x%amount%"
+  claimed-batch: "&#6DD17AВыдано наград: &f%count%&7. Осталось в очереди: &f%left%"
+  inventory-full: "&#E06C75Освободи место в инвентаре."
+  queue-empty: "&7Очередь наград пуста."
+  busy: "&7Подожди, выдача ещё идёт."
+
+# переключатели
+toggle:
+  usage: "&7Использование: /quest toggle <bossbar|actionbar|sounds|auto>"
+  bossbar-on: "&#6DD17AБоссбар включён."
+  bossbar-off: "&7Боссбар выключен."
+  actionbar-on: "&#6DD17AActionBar включён."
+  actionbar-off: "&7ActionBar выключен."
+  sounds-on: "&#6DD17AЗвуки включены."
+  sounds-off: "&7Звуки выключены."
+  auto-on: "&#6DD17AАвто-трек включён."
+  auto-off: "&7Авто-трек выключен."
+
+# админ-команды
+admin:
+  usage:
+    - "&#E6B450JQuests &8- &7управление"
+    - "&f/jq reload &8- &7перезагрузить конфиги и квесты"
+    - "&f/jq info [игрок] &8- &7состояние плагина или игрока"
+    - "&f/jq progress <игрок> <id> <set|add> <число>"
+    - "&f/jq complete <игрок> <id>"
+    - "&f/jq reset <игрок> <id|stage N|all>"
+    - "&f/jq reward <игрок> <reward_id>"
+    - "&f/jq season <info|set <id>>"
+    - "&f/jq update [check|apply] &8- &7проверить или скачать обновление"
+  reloaded: "&#6DD17AКонфиг перезагружен (%ms% мс). Этапов: &f%stages%&7, квестов: &f%quests%"
+  info-global:
+    - "&#E6B450JQuests &8- &7сезон &f%season%"
+    - "&7Этапов: &f%stages% &8| &7Квестов: &f%quests% &8| &7Онлайн в кеше: &f%cached%"
+    - "&7БД: &f%storage%"
+  info-player:
+    - "&#E6B450%player% &8- &7сезон &f%season%"
+    - "&7Закрыто: &f%completed%&7/&f%total% &8(%percent%%)"
+    - "&7Очередь наград: &f%pending% &8| &7Закреплён: &f%pinned%"
+  progress-updated: "&#6DD17AПрогресс обновлён: &f%player% %id% -> %progress%/%target%"
+  completed: "&#6DD17AКвест закрыт вручную: &f%player% %id%"
+  reset-quest: "&7Сброшен квест &f%id% &7у игрока &f%player%."
+  reset-stage: "&7Сброшен этап &f%stage% &7у игрока &f%player%."
+  reset-all: "&7Сброшен весь прогресс игрока &f%player% &7в сезоне &f%season%."
+  reward-sent: "&#6DD17AНаграда &f%id% &7отправлена в очередь игрока &f%player%."
+  reward-not-found: "&#E06C75Награда %id% не найдена."
+  season-info: "&7Текущий сезон: &f%season%"
+  season-changed: "&#6DD17AСезон переключён на &f%season%&7."
+  season-invalid: "&#E06C75Некорректный ID сезона (1-32 символа: латиница, цифры, _ и -)."
+
+# проверка и автообновление
+update:
+  usage: "&7Использование: /jq update <check|apply>"
+  disabled: "&7Проверка обновлений выключена в config.yml."
+  download-disabled: "&#E06C75Скачивание обновлений по команде выключено в config.yml."
+  checking: "&7Проверяю обновления..."
+  busy: "&7Обновление уже скачивается."
+  up-to-date: "&#6DD17AУстановлена последняя версия: &f%current%"
+  available: "&#E6B450Доступна версия &f%latest% &7(текущая: &f%current%&7). Команда: &f/jq update apply"
+  check-failed: "&#E06C75Не удалось проверить обновления: &f%error%"
+  downloading: "&7Скачиваю обновление &f%latest%&7..."
+  downloaded: "&#6DD17AСкачано &f%file% &7(&f%size%&7) в plugins/update. Перезапусти сервер."
+  download-failed: "&#E06C75Не удалось скачать обновление: &f%error%"
+
+# меню этапов
+gui:
+  bar-fill: "█"
+  bar-empty: "░"
+  bar-fill-color: "&#6DD17A"
+  bar-empty-color: "&8"
+  status-locked: "&#E06C75Закрыт"
+  status-open: "&#E6B450В процессе"
+  status-threshold: "&#6DD17AПорог пройден"
+  status-complete: "&#6DD17AЗакрыт на 100%"
+  status-available: "&#E6B450Доступен"
+  back: "&#E6B450← Назад"
+  prev-page: "&#E6B450← Страница %page%"
+  next-page: "&#E6B450Страница %page% →"
+  close: "&#E06C75Закрыть"
+
+  stages:
+    title: "&#E6B450Квесты &8| &7Сезон %season%"
+    stage-name: "&#E6B450Этап %stage%: &f%title%"
+    stage-lore:
+      - "%status%"
+      - "%bar% &f%completed%&7/&f%total%"
+      - "&7Порог открытия дальше: &f%required%&7/&f%total%"
+      - "&7Бонус 100%: &f%bonus%"
+      - ""
+      - "&#E6B450▸ ЛКМ - открыть этап"
+    quick-current-name: "&#6DD17AТекущий квест"
+    quick-current-lore:
+      - "&7%title%"
+      - "&7Прогресс: &f%progress%&7/&f%target%"
+      - ""
+      - "&#E6B450▸ ЛКМ - открыть"
+    quick-current-none: "&7Все доступные квесты закрыты."
+    rewards-name: "&#E6B450Очередь наград"
+    rewards-lore:
+      - "&7Ожидают выдачи: &f%pending%"
+      - ""
+      - "&#E6B450▸ ЛКМ - забрать"
+    top-name: "&#E6B450Топ игроков"
+    top-lore:
+      - "&7Твой прогресс: &f%completed%&7/&f%total% &8(%percent%%)"
+      - ""
+      - "&#E6B450▸ ЛКМ - открыть рейтинг"
+    settings-name: "&fНастройки"
+    settings-lore:
+      - "&7Боссбар, ActionBar, звуки."
+      - ""
+      - "&#E6B450▸ ЛКМ - изменить"
+    bonus-none: "нет"
+    bonus-count: "%count% поз."
+
+  quests:
+    title: "&#E6B450Этап %stage%: &f%title% &8(%page%/%pages%)"
+    quest-name: "%color%%id% &f%title%"
+    quest-lore:
+      - "%status%"
+      - "%bar% &f%progress%&7/&f%target%"
+      - "&7Цель: &f%goal%"
+      - "&7Награда: &f%reward_count% поз."
+      - ""
+      - "&#E6B450▸ ЛКМ - подробнее / сдача"
+      - "&7▸ ПКМ - закрепить на боссбаре"
+    filter-name: "&#E6B450Фильтр: &f%filter%"
+    filter-lore:
+      - "&7Переключает список заданий."
+      - ""
+      - "&#E6B450▸ ЛКМ - сменить"
+    filter-all: "Все"
+    filter-available: "Доступные"
+    filter-active: "В процессе"
+    filter-completed: "Закрытые"
+
+  detail:
+    title: "&#E6B450%id% &f%title%"
+    info-name: "&#E6B450%title%"
+    info-lore:
+      - "%status%"
+      - "%bar% &f%progress%&7/&f%target%"
+      - "&7Тип: &f%type%"
+      - "&7Цель: &f%goal%"
+    reward-name: "&#E6B450Награда: &f%item%"
+    reward-lore:
+      - "&7Количество: &f%amount% шт."
+      - "&8Выдаётся за выполнение квеста."
+    meta-firework: "&7Длительность полёта: &f%power%"
+    meta-enchants: "&7Чары: &f"
+    meta-name: "&7Название: &f%name%"
+    track-name: "&#6DD17AНачать / Остановить"
+    track-lore:
+      - "&7Запускает выполнение квеста"
+      - "&7и закрепляет его в боссбаре."
+    turn-in-name: "&#6DD17AСдать предметы"
+    turn-in-lore:
+      - "&7Открыть окно сдачи."
+      - "&7Нужно ещё: &f%left%"
+
+  turn-in:
+    title: "&#E6B450Сдача: &f%id%"
+    submit-name: "&#6DD17AСдать подходящие предметы"
+    submit-lore:
+      - "&7В инвентаре найдено: &f%found%"
+      - "&7Осталось сдать: &f%left%"
+      - ""
+      - "&#E6B450▸ ЛКМ - сдать сейчас"
+
+  rewards:
+    title: "&#E6B450Очередь наград &8(%page%/%pages%)"
+    entry-name: "&#E6B450Награда: &f%item%"
+    entry-lore:
+      - "&7Источник: &f%source%"
+      - "&7Количество: &f%amount% шт."
+      - ""
+      - "&#E6B450▸ ЛКМ - забрать"
+    claim-all-name: "&#6DD17AЗабрать всё"
+    claim-all-lore:
+      - "&7Попытаться выдать всё,"
+      - "&7что влезет в инвентарь."
+    empty-name: "&7Очередь пуста"
+
+  leaderboard:
+    title: "&#E6B450Топ сезона &f%season%"
+    entry-name: "&#E6B450#%pos% &f%name%"
+    entry-lore:
+      - "&7Закрыто квестов: &f%completed%&7/&f%total%"
+      - "&7Прогресс: &f%percent%%"
+
+  settings:
+    title: "&#E6B450Настройки"
+    on: "&#6DD17AВкл"
+    off: "&#E06C75Выкл"
+    bossbar-name: "&fБоссбар: %state%"
+    actionbar-name: "&fActionBar: %state%"
+    sounds-name: "&fЗвуки: %state%"
+    auto-name: "&fАвто-трек: %state%"
+
+  test:
+    title: "&#E6B450Тест механик &8(%done%/%total%) &8| %page%/%pages%"
+    quest-name: "%color%%type%"
+    quest-lore:
+      - "%status%"
+      - "&7Прогресс: &f%progress%&7/&f1"
+      - "&7Без наград, только проверка."
+      - ""
+      - "&#E6B450▸ ЛКМ - отслеживать в боссбаре"
+      - "&7▸ Выполни действие в игре"
+    reset-name: "&#E06C75Сбросить тест"
+    reset-lore:
+      - "&7Очищает прогресс тестовых заданий."
+    completed-chat: "&#6DD17AТест пройден: &f%type% &8(%id%)"
+    reset-chat: "&7Прогресс тестовых заданий сброшен."
+
+# названия типов квестов
+types:
+  EAT: "Еда"
+  DRINK: "Зелья"
+  CRAFT: "Крафт"
+  SMELT: "Переплавка"
+  SMOKE: "Коптильня"
+  CAMPFIRE_COOK: "Костёр"
+  BREW: "Зельеварение"
+  ENCHANT: "Зачарование"
+  RENAME: "Переименование"
+  DISENCHANT: "Снятие чар"
+  STONECUT: "Камнерез"
+  LOOM: "Ткацкий станок"
+  TRIM: "Отделка брони"
+  COPY_MAP: "Копирование карт"
+  SIGN_BOOK: "Книги"
+  MINE: "Добыча"
+  PLACE: "Строительство"
+  PLANT: "Посадка"
+  HARVEST: "Сбор урожая"
+  GROW_TREE: "Выращивание деревьев"
+  TILL: "Вспашка"
+  STRIP: "Обтёска брёвен"
+  WAX: "Вощение меди"
+  SCRAPE: "Очистка меди"
+  BUCKET_FILL: "Наполнение вёдер"
+  FISH_RELEASE: "Выпуск рыбы"
+  IGNITE: "Розжиг костра"
+  EXTINGUISH: "Тушение костра"
+  FISH: "Рыбалка"
+  KILL: "Охота"
+  BLOCK_SHIELD: "Блок щитом"
+  TARGET: "Стрельба по мишени"
+  REFLECT: "Отражение удара"
+  TOTEM: "Тотем бессмертия"
+  TAME: "Приручение"
+  BREED: "Разведение"
+  SHEAR: "Стрижка овец"
+  DYE: "Окраска овец"
+  MILK: "Дойка"
+  HONEY: "Сбор мёда"
+  CURE: "Лечение жителя"
+  TRADE: "Торговля"
+  BARTER: "Бартер с пиглинами"
+  TURN_IN: "Сдача предметов"
+  SLEEP: "Сон"
+  PORTAL: "Порталы"
+  BIOME: "Исследование биомов"
+  RIDE: "Поездка"
+  GLIDE: "Полёт на элитрах"
+  JUKEBOX: "Проигрыватель"

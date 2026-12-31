@@ -1,0 +1,116 @@
+# идентификатор сезона (смена начинает новый прогресс, история сохраняется)
+season: "s1"
+
+storage:
+  # sqlite или mysql
+  type: "sqlite"
+  sqlite-file: "jquests.db"
+  mysql:
+    host: "127.0.0.1"
+    port: 3306
+    database: "jquests"
+    username: "root"
+    password: ""
+    params: "useSSL=false&characterEncoding=utf8"
+    pool-size: 8
+    max-lifetime-ms: 1800000
+
+# интервал автосохранения профилей в секундах
+autosave-seconds: 60
+
+progression:
+  # true: прогресс копится только у начатого (выбранного) квеста
+  # false: все открытые квесты копятся автоматически
+  require-active-quest: true
+  # true: квест n+1 открывается после закрытия n
+  # false: все квесты открытого этапа доступны сразу
+  strict-sequential-quests: true
+  # true: этап n+1 открывается после полного закрытия этапа n
+  # false: этап n+1 открывается по unlock-required из quests_<number>.yml
+  strict-sequential-stages: true
+  # копить ли прогресс по ещё закрытым квестам и этапам
+  count-locked-quests: false
+  # разрешённые миры (пустой список - все миры)
+  allowed-worlds: []
+  # запрещённые миры
+  disabled-worlds: []
+  # игнорировать креатив и наблюдателя
+  ignore-creative: true
+  # учитывать отмены событий от WorldGuard и других приватов
+  respect-cancelled-events: true
+
+bossbar:
+  enabled: true
+  # green, blue, red, yellow, pink, purple, white
+  color: "GREEN"
+  # progress, notched_6, notched_10, notched_12, notched_20
+  overlay: "NOTCHED_10"
+  # переключать бар на последний обновлённый квест
+  auto-track-on-progress: true
+  # скрывать бар через N секунд без обновлений (0 - не скрывать)
+  auto-hide-seconds: 25
+  # троттлинг обновления бара в мс
+  update-throttle-ms: 200
+
+feedback:
+  actionbar-enabled: true
+  actionbar-throttle-ms: 350
+  title-on-quest-complete: true
+  title-on-stage-complete: true
+  particles-on-complete: true
+  broadcast-stage-complete: true
+  sounds:
+    quest-progress: "ENTITY_EXPERIENCE_ORB_PICKUP;0.25;1.6"
+    quest-complete: "ENTITY_PLAYER_LEVELUP;0.9;1.15"
+    stage-unlock: "UI_TOAST_CHALLENGE_COMPLETE;0.85;1.0"
+    stage-complete: "UI_TOAST_CHALLENGE_COMPLETE;1.0;1.2"
+    reward-claim: "ENTITY_ITEM_PICKUP;0.8;1.1"
+    error: "ENTITY_VILLAGER_NO;0.8;1.0"
+    click: "UI_BUTTON_CLICK;0.6;1.2"
+
+rewards:
+  # автовыдача в инвентарь при закрытии (остаток уходит в очередь)
+  auto-deliver-on-complete: true
+  # уведомлять при входе о невыданных наградах
+  notify-pending-on-join: true
+  # лимит слотов за один клик "Забрать всё"
+  max-claim-batch: 54
+
+anti-abuse:
+  # трекать поставленные игроками блоки против фарма руд
+  track-placed-blocks: true
+  # кулдаун повторного зачёта одной рамки портала в секундах
+  portal-cooldown-seconds: 300
+  # кулдаун повторной дойки одной сущности в секундах
+  milk-entity-cooldown-seconds: 300
+  # максимальный шаг за один тик для ride/glide (защита от телепортов)
+  max-move-step-blocks: 16.0
+  # минимальная дистанция для сброса в прогресс ride/glide
+  move-flush-distance: 10.0
+  # учитывать уникальные координаты/UUID в профильных квестах
+  unique-positions: true
+  # сохранять анти-абуз сеты в базу между рестартами
+  persist-in-storage: true
+  # минимальный интервал между кликами в GUI в мс
+  gui-click-cooldown-ms: 150
+
+gui:
+  # размер меню этапов (27, 36, 45, 54)
+  stages-rows: 6
+  filler-material: "GRAY_STAINED_GLASS_PANE"
+  stage-slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25]
+  quest-slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
+  # интервал обновления кеша топа в секундах
+  leaderboard-refresh-seconds: 120
+
+updates:
+  enabled: true
+  github-repo: "JavaRoot1337/JQuests"
+  check-on-startup: true
+  # интервал фоновой проверки обновлений в минутах
+  check-interval-minutes: 360
+  # уведомлять админов при входе о новой версии
+  notify-admins-on-join: true
+  include-prereleases: false
+  # разрешить скачивание в plugins/update по команде /jq update apply
+  allow-command-download: true
