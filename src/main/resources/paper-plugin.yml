@@ -1,6 +1,24 @@
 name: JQuests
 version: '${version}'
 main: ru.javaroot.jquests.JQuests
+loader: ru.javaroot.jquests.platform.LibraryLoader
 api-version: '26.2'
 folia-supported: true
 authors: [JavaRoot]
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+      join-classpath: true
+    Vault:
+      load: BEFORE
+      required: false
+      join-classpath: true
+permissions:
+  jquests.use:
+    default: true
+  jquests.admin:
+    default: op
+  jquests.update:
+    default: op
